@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Charge Trace</title><link rel="stylesheet" href="style.css"></head><body><main>
+<h1>Charge Trace</h1><p class="lead">Turns raw voltage and current readings into a score you can explain. Every deduction shows the measurement behind it.</p>
+<div class="card stats" id="stats"></div><div class="card"><h2>Power over time</h2><div id="chart"></div></div>
+<div class="grid"><div class="card"><h2>Findings</h2><div id="findings"></div></div><div class="card"><h2>Session data</h2>
+<label>Sample session<select id="sample"></select></label><label>Rated power (W)<input id="rated" type="number" value="18" min="1"></label><label>Or open a CSV<input id="file" type="file" accept=".csv,text/csv"></label><label>Readings<textarea id="csv" rows="6" spellcheck="false"></textarea></label><p class="note" id="rejected"></p></div></div>
+<p class="note">Demo project with synthetic data. It describes charging behaviour, not battery health.</p></main><script type="module" src="app.js"></script></body></html>
